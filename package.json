@@ -1,0 +1,1 @@
+{"description":"YasirAI backend (zero dependencies) + premium dashboard","engines":{"node":">=18"},"name":"yasirai","private":true,"scripts":{"start":"node server/server.js"},"version":"1.0.0"}
